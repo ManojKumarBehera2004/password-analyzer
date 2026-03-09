@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cyber Password Analyzer</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<canvas id="matrix"></canvas>
+
+<div class="container">
+
+<h1>Cyber Password Analyzer</h1>
+
+<div class="input-area">
+
+<input type="password" id="password" placeholder="Enter password">
+
+<button onclick="togglePassword()">👁</button>
+
+</div>
+
+<div class="meter">
+<div id="bar"></div>
+</div>
+
+<div class="info">
+
+<p id="strength">Strength: </p>
+
+<p id="entropy">Entropy: </p>
+
+<p id="time">Estimated Crack Time: </p>
+
+<p id="suggestions">Suggestions: </p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
